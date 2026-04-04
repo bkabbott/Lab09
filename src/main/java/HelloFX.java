@@ -1,10 +1,10 @@
 /**
- * File: HelloJavaFx.java
+ * File: HelloFX.java
  * Class: CSCI 1302
  * Author: Brian Abbott
  * Created on: 3/23/26
  * Last modified: 3/23/26
- * Description: To be filled in by the user.
+ * Description: Hello World to test setup
  */
 
 import javafx.application.Application;

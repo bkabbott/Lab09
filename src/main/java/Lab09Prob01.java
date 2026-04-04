@@ -9,12 +9,12 @@ import javafx.stage.Stage;
 import static java.lang.Double.parseDouble;
 
 /**
- * File: Calculator.java
+ * File: Lab09Prob01.java
  * Class: CSCI 1302
  * Author: Brian Abbott, Jiya Shah, Myles McGee
  * Created on: 3/03/26
  * Last modified: 4/03/26
- * Description: Simple Calculator GUI
+ * Description: A simple GUI program to calculate miles per gallon.
  */
 
 public class Lab09Prob01 extends Application {

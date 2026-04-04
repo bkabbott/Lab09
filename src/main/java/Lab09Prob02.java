@@ -11,7 +11,7 @@ import static java.lang.Double.parseDouble;
 
 
 /**
- * File: Calculator.java
+ * File: Lab09Prob02.java
  * Class: CSCI 1302
  * Author: Brian Abbott, Jiya Shah, Myles McGee
  * Created on: 4/03/26
